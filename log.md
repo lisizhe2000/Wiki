@@ -36,3 +36,21 @@
   - `wiki/topics/云原生数据库架构.md`（追加 DDL/Recovery 挑战、新增素材汇总）
 - **原始素材**：`raw/articles/docs.polardbpg.com/` 下 32 个 markdown 文件
 - **状态**：完成
+
+## 2026-04-11 — 初始化 AI 主题
+
+- **操作**：新增 AI 工具主题
+- **状态**：完成
+
+## 2026-04-11 ingest | claude.md怎么写才能让Claude Code更高效？
+
+- **原始素材**：`raw/zhihu/2026-04-11-claude-md-claude-code-更高效.md`
+- **新增页面**：`wiki/sources/2026-04-11-claude-md-claude-code-更高效.md`
+- **新增页面**：`wiki/entities/CLAUDE.md（指令文件）.md`
+- **新增页面**：`wiki/entities/Claude Code.md`
+- **新增页面**：`wiki/entities/Hooks.md`
+- **新增页面**：`wiki/entities/上下文管理.md`
+- **新增页面**：`wiki/entities/分层加载.md`
+- **新增页面**：`wiki/topics/Claude Code 配置与上下文工程.md`
+- **状态**：完成
+- **备注**：知乎正文通过公开 API 元数据和 Telegraph 镜像补全
